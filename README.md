@@ -434,8 +434,6 @@ If this survey or corpus supports your work, please cite:
 }
 ```
 
-GitHub can also generate a citation from [CITATION.cff](CITATION.cff).
-
 ## License
 
 This repository is licensed under the [Apache License 2.0](LICENSE).
