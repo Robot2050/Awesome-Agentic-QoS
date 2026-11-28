@@ -16,7 +16,6 @@
 </p>
 
 <p>
-  <a href="https://github.com/Robot2050/Awesome-Agentic-QoS/stargazers"><img src="https://img.shields.io/github/stars/Robot2050/Awesome-Agentic-QoS?style=flat-square&logo=github&color=F4B400" alt="GitHub stars"/></a>
   <img src="https://img.shields.io/badge/Curated_Works-72-7C3AED?style=flat-square" alt="72 curated works"/>
   <img src="https://img.shields.io/badge/Coverage-2002_to_2026-0EA5E9?style=flat-square" alt="Coverage from 2002 to 2026"/>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-22C55E?style=flat-square" alt="Apache 2.0 license"/></a>
