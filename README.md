@@ -110,7 +110,7 @@ Two distinctions recur throughout the collection. Statistical targets such as ex
 <em>The unit of quality expands from endpoint invocation to the complete task trajectory, requiring corresponding changes in objectives, controls, and assurance.</em>
 </div>
 
-Each era retains useful abstractions while exposing assumptions that the next must revise. The dates mark periods of emphasis rather than strict boundaries.
+The five eras overlap. Each retains useful abstractions while exposing assumptions that the next must revise. The dates mark periods of emphasis rather than strict boundaries.
 
 | Era | Unit of quality | Typical controls | Residual gap for agentic services |
 |:---|:---|:---|:---|
@@ -304,6 +304,8 @@ Reliability is a property of model, harness, domain, and horizon together. A use
 </div>
 
 Runtime control connects measured service behavior to operational decisions. A stronger model can reduce retries, additional verification can make a cheaper model acceptable, and a multi-agent topology can improve evidence while adding coordination failures. These interactions motivate joint control rather than independent heuristics.
+
+Cascade depth and verification depth must be distinguished. A cascade decides whether to obtain another model response, whereas verification assesses an existing result against evidence or constraints.
 
 | Control knob | Governing trade-off | Decision layer |
 |:---|:---|:---|
