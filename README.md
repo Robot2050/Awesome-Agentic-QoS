@@ -8,12 +8,12 @@
   <b>A curated map of quality modeling, evaluation, efficient serving, reliable execution,<br/>
   runtime control, and governance for agentic AI services.</b>
 </p>
-
 <p>
-  <a href="Quality_of_Service_for_Agentic_AI_A_Survey.pdf"><img src="https://img.shields.io/badge/Survey-PDF-0B7285?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Survey PDF"/></a>
+  <a href="https://doi.org/10.20944/preprints202612.0094.v1"><img src="https://img.shields.io/badge/Survey-PDF-0B7285?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Survey PDF"/></a>
   <a href="docs/TAXONOMY.md"><img src="https://img.shields.io/badge/Taxonomy-Five_Axes-2563EB?style=for-the-badge" alt="Five-axis taxonomy"/></a>
   <a href="#citation"><img src="https://img.shields.io/badge/Citation-BibTeX-7C3AED?style=for-the-badge" alt="Citation"/></a>
 </p>
+
 
 <p>
   <img src="https://img.shields.io/badge/Curated_Works-72-7C3AED?style=flat-square" alt="72 curated works"/>
@@ -427,12 +427,15 @@ A suitable entry should make a direct contribution to task-level quality modelin
 If this survey or corpus supports your work, please cite:
 
 ```bibtex
-@misc{zhao2026agenticqos,
-  title  = {Quality of Service for Agentic AI: A Survey of Modeling, Measurement, and Runtime Optimization},
-  author = {Jihao Zhao and Shuaishuai Zu and Zhe Sun and Jiabao Kang and Pengfei Li and Biao Qin},
-  year   = {2026},
-  note   = {Manuscript},
-  url    = {https://github.com/Robot2050/Awesome-Agentic-QoS}
+@article{202612.0094,
+	doi = {10.20944/preprints202612.0094.v1},
+	url = {https://doi.org/10.20944/preprints202612.0094.v1},
+	year = 2026,
+	month = {December},
+	publisher = {Preprints},
+	author = {Jihao Zhao and Shuaishuai Zu and Zhe Sun and Jiabao Kang and Pengfei Li and Biao Qin},
+	title = {Quality of Service for Agentic AI: A Survey of Modeling, Measurement, and Runtime Optimization},
+	journal = {Preprints}
 }
 ```
 
