@@ -335,6 +335,7 @@ Three problems keep joint control open. Task difficulty is only partially observ
 - **ICML 2024** [Language Agents as Optimizable Graphs](https://arxiv.org/abs/2402.16823). [[Code](https://github.com/metauto-ai/gptswarm)]
 - **arXiv 2024** [AgentSquare: Automatic LLM Agent Search in Modular Design Space](https://arxiv.org/abs/2410.06153).
 - **ICLR 2024** [A Dynamic LLM-Powered Agent Network for Task-Oriented Agent Collaboration](https://arxiv.org/abs/2310.02170). [[Code](https://github.com/SALT-NLP/DyLAN)]
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ### Selection and Routing Surveys
 
